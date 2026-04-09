@@ -1,0 +1,28 @@
+{
+  "appHost": {
+    "path": "apphost.cs"
+  },
+  "profiles": {
+    "https": {
+      "applicationUrl": "https://refexprrepro.dev.localhost:17142;http://refexprrepro.dev.localhost:15145",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_ENVIRONMENT": "Development",
+        "ASPIRE_DASHBOARD_OTLP_ENDPOINT_URL": "https://refexprrepro.dev.localhost:21225",
+        "ASPIRE_DASHBOARD_MCP_ENDPOINT_URL": "https://refexprrepro.dev.localhost:23268",
+        "ASPIRE_RESOURCE_SERVICE_ENDPOINT_URL": "https://refexprrepro.dev.localhost:22228"
+      }
+    },
+    "http": {
+      "applicationUrl": "http://refexprrepro.dev.localhost:15145",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_ENVIRONMENT": "Development",
+        "ASPIRE_DASHBOARD_OTLP_ENDPOINT_URL": "http://refexprrepro.dev.localhost:19108",
+        "ASPIRE_DASHBOARD_MCP_ENDPOINT_URL": "http://refexprrepro.dev.localhost:18299",
+        "ASPIRE_RESOURCE_SERVICE_ENDPOINT_URL": "http://refexprrepro.dev.localhost:20146",
+        "ASPIRE_ALLOW_UNSECURED_TRANSPORT": "true"
+      }
+    }
+  }
+}
